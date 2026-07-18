@@ -1,0 +1,6 @@
+.git
+.vercel
+.DS_Store
+*.log
+agent-transcripts
+terminals
