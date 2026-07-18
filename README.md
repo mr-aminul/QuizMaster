@@ -4,6 +4,9 @@ Interactive quiz website for a university project.
 
 **Stack:** HTML, CSS, JavaScript · PHP · MySQL (local) · SQLite (Vercel demo)
 
+- **Live demo:** [https://quizmaster-liard-six.vercel.app](https://quizmaster-liard-six.vercel.app)
+- **GitHub:** [https://github.com/mr-aminul/QuizMaster](https://github.com/mr-aminul/QuizMaster)
+
 ---
 
 ## How to share this project (Google Drive)
